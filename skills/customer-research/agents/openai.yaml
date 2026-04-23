@@ -1,0 +1,4 @@
+interface:
+  display_name: "客户调研"
+  short_description: "研究客户现状、经营挑战、协作链条与销售切入点的深度分析技能"
+  default_prompt: "Use $customer-research to research this customer, produce both required reports, compare them, identify breakthrough entry points, and prepare role-specific interview questions."
